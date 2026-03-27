@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuestionario TFG — E-commerce</title>
+  <style>
+    body { font-family: sans-serif; display: flex; align-items: center;
+           justify-content: center; min-height: 100vh; margin: 0;
+           background: #f5f5f5; }
+    .box { background: white; padding: 2rem; border-radius: 12px;
+           text-align: center; max-width: 420px; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+    p { color: #555; font-size: 15px; line-height: 1.6; }
+    a { display: inline-block; margin-top: 1.2rem; padding: 10px 24px;
+        background: #2563eb; color: white; border-radius: 8px;
+        text-decoration: none; font-size: 15px; }
+  </style>
+</head>
+<body>
+<div class="box">
+  <p>Redirigiendo al cuestionario...<br>Si no te redirige automáticamente, <a id="link" href="#">haz clic aquí</a>.</p>
+</div>
+<script>
+  const urls = [
+    "https://forms.gle/fTrsMuFvHiXiCzWx6",
+    "https://forms.gle/VCxucmrymhMB4H4N7"
+  ];
+  const dest = urls[Math.floor(Math.random() * urls.length)];
+  document.getElementById('link').href = dest;
+  setTimeout(function(){ window.location.href = dest; }, 800);
+</script>
+</body>
+</html>
